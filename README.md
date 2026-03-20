@@ -1,6 +1,6 @@
-# time-video-app
+# Radix-Eelectron-Template
 
-An Electron application with React
+An Electron application with React / TailwindCSS / Radix-UI
 
 ## Recommended IDE Setup
 
